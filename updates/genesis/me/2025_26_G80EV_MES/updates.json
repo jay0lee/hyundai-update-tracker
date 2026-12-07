@@ -1,0 +1,25 @@
+{
+  "brand": "GN",
+  "destPath": "2025_26_G80EV_MES",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJtZSIsIm1jb2RlIjoiMTk4NSIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI2Mjc1LzIwMjVfMjZfRzgwRVZfTUVTLmpzb24iLCJpc05zdW0iOnRydWV9.9Zcqn6n5PYUuxHWnTZJDQGB5p3CT4J8bSw2cqN-SthY",
+  "dvcName": "2025-26 G80 Electrified",
+  "engDvcName": "2025-26 G80 Electrified",
+  "engVclName": "G80",
+  "mcode": "1985",
+  "mediaType": "USB",
+  "modelNames": [
+    "RG3EAE.PCCLN.ME"
+  ],
+  "platformCode": "25",
+  "priority": "493",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "RG3E.MES.ccIC2.*"
+  ],
+  "swVers": [
+    "RG3E.MES.ccIC2.001.009.261012"
+  ],
+  "vclName": "G80"
+}
