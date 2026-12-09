@@ -8,9 +8,10 @@
   "mcode": "1801",
   "mediaType": "USB",
   "modelNames": [
-    "NE1KNAE.SCBMN.NZ",
+    "NE1KNAE.SCBMC.NZ",
     "NE1KN25BE.SCBMC.NZ",
-    "NE1KN26BE.SCBMC.NZ"
+    "NE1KN26BE.SCBMC.NZ",
+    "NE1KN27BE.SCBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "501",
@@ -20,7 +21,8 @@
   "swVerIdxs": [
     "NE1KN.OCE.ccNC.*",
     "NE1KN25.OCE.ccNC.*",
-    "NE1KN26.OCE.ccNC.*"
+    "NE1KN26.OCE.ccNC.*",
+    "NE1KN27.OCE.ccNC.*"
   ],
   "swVers": [
     "NE1KN.OCE.ccNC.001.002.260408",

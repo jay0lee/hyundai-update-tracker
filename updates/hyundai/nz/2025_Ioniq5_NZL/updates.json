@@ -8,7 +8,8 @@
   "mcode": "1902",
   "mediaType": "USB",
   "modelNames": [
-    "NE1AE.SCBMC.NZ"
+    "NE1AE.SCBMC.NZ",
+    "NE1MY27AE.SCBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "499",
@@ -16,7 +17,8 @@
   "releaseDate": "",
   "serviceYn": "Y",
   "swVerIdxs": [
-    "NE1.OCE.ccNC.*"
+    "NE1.OCE.ccNC.*",
+    "NE1MY27.OCE.ccNC.*"
   ],
   "swVers": [
     "NE1.OCE.ccNC.001.002.260408"

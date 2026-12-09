@@ -10,8 +10,10 @@
   "modelNames": [
     "MQ4PEAH.SCBMC.NZ",
     "MQ4MY26BH.SCBMC.NZ",
+    "MQ4MY27BH.SCBMC.NZ",
     "MQ4PEAH.SLBMC.NZ",
-    "MQ4MY26BH.SLBMC.NZ"
+    "MQ4MY26BH.SLBMC.NZ",
+    "MQ4MY27BH.SLBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "100",
@@ -21,8 +23,10 @@
   "swVerIdxs": [
     "MQ4PE.OCE.ccNC.*",
     "MQ4MY26.OCE.ccNC.*",
+    "MQ4MY27.OCE.ccNC.*",
     "MQ4PE.OCE.ccNC_Lite.*",
-    "MQ4MY26.OCE.ccNC_Lite.*"
+    "MQ4MY26.OCE.ccNC_Lite.*",
+    "MQ4MY27.OCE.ccNC_Lite.*"
   ],
   "swVers": [
     "MQ4PE.OCE.ccNC.001.002.260408",

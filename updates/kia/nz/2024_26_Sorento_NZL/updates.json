@@ -8,10 +8,12 @@
   "mcode": "1802",
   "mediaType": "USB",
   "modelNames": [
-    "MQ4PEAS.SCBMC.NZ",
-    "MQ4MY26BS.SCBMC.NZ",
-    "MQ4PEAS.SLBMC.NZ",
-    "MQ4MY26BS.SLBMC.NZ"
+    "MQ4PE.OCE.ccNC.*",
+    "MQ4MY26.OCE.ccNC.*",
+    "MQ4MY27.OCE.ccNC.*",
+    "MQ4PE.OCE.ccNC_Lite.*",
+    "MQ4MY26.OCE.ccNC_Lite.*",
+    "MQ4MY27.OCE.ccNC_Lite.*"
   ],
   "platformCode": "23",
   "priority": "100",
@@ -21,8 +23,10 @@
   "swVerIdxs": [
     "MQ4PE.OCE.ccNC.*",
     "MQ4MY26.OCE.ccNC.*",
+    "MQ4MY27.OCE.ccNC.*",
     "MQ4PE.OCE.ccNC_Lite.*",
-    "MQ4MY26.OCE.ccNC_Lite.*"
+    "MQ4MY26.OCE.ccNC_Lite.*",
+    "MQ4MY27.OCE.ccNC_Lite.*"
   ],
   "swVers": [
     "MQ4PE.OCE.ccNC.001.002.260408",

@@ -8,7 +8,8 @@
   "mcode": "1971",
   "mediaType": "USB",
   "modelNames": [
-    "SV1AS.SCBMC.NZ"
+    "SV1AE.SCBMC.NZ",
+    "SV1AWDAS.SCBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "500",
@@ -16,7 +17,8 @@
   "releaseDate": "",
   "serviceYn": "Y",
   "swVerIdxs": [
-    "SV1.OCE.ccNC.*"
+    "SV1.OCE.ccNC.*",
+    "SV1AWD.OCE.ccNC.*"
   ],
   "swVers": [
     "SV1.OCE.ccNC.001.002.260408"

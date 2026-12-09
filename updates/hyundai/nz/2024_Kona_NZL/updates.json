@@ -9,7 +9,9 @@
   "mediaType": "USB",
   "modelNames": [
     "SX2AS.SCBMC.NZ",
-    "SX2AS.SLBMN.NZ"
+    "SX2MY27AS.SCBMC.NZ",
+    "SX2AS.SLBMC.NZ",
+    "SX2MY27AS.SLBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "100",
@@ -18,7 +20,9 @@
   "serviceYn": "Y",
   "swVerIdxs": [
     "SX2.OCE.ccNC.*",
-    "SX2.OCE.ccNC_Lite.*"
+    "SX2MY27.OCE.ccNC.*",
+    "SX2.OCE.ccNC_Lite.*",
+    "SX2MY27.OCE.ccNC_Lite.*"
   ],
   "swVers": [
     "SX2.OCE.ccNC.001.002.260408",

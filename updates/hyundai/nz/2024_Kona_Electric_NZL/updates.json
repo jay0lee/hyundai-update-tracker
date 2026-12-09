@@ -8,7 +8,8 @@
   "mcode": "1739",
   "mediaType": "USB",
   "modelNames": [
-    "SX2EVAE.SCBMN.NZ"
+    "SX2EVAE.SCBMN.NZ",
+    "SX2EVMY27AE.SCBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "100",
@@ -16,7 +17,8 @@
   "releaseDate": "",
   "serviceYn": "Y",
   "swVerIdxs": [
-    "SX2EV.OCE.ccNC.*"
+    "SX2.OCE.ccNC_Lite.*",
+    "SX2MY27.OCE.ccNC_Lite.*"
   ],
   "swVers": [
     "SX2EV.OCE.ccNC.001.002.260408"

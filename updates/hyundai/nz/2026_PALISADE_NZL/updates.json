@@ -8,7 +8,8 @@
   "mcode": "2058",
   "mediaType": "USB",
   "modelNames": [
-    "LX3AS.SCBMC.NZ"
+    "LX3AS.SCBMC.NZ",
+    "LX3MY27AS.SCBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "498",
@@ -16,7 +17,8 @@
   "releaseDate": "",
   "serviceYn": "Y",
   "swVerIdxs": [
-    "LX3.OCE.ccNC.*"
+    "????.LX3.OCE.ccNC.*",
+    "????.LX3MY27.OCE.ccNC.*"
   ],
   "swVers": [
     "264A.LX3.OCE.ccNC.001.002.260410"

@@ -9,7 +9,9 @@
   "mediaType": "USB",
   "modelNames": [
     "KA4AS.SCBMC.NZ",
-    "KA4AS.SLBMC.NZ"
+    "KA4MY27AH.SCBMC.NZ",
+    "KA4AS.SLBMC.NZ",
+    "KA4MY27AS.SLBMC.NZ"
   ],
   "platformCode": "23",
   "priority": "497",
@@ -18,7 +20,9 @@
   "serviceYn": "Y",
   "swVerIdxs": [
     "KA4.OCE.ccNC.*",
-    "KA4.OCE.ccNC_Lite.*"
+    "KA4MY27.OCE.ccNC.*",
+    "KA4.OCE.ccNC_Lite.*",
+    "KA4MY27.OCE.ccNC_Lite.*"
   ],
   "swVers": [
     "KA4.OCE.ccNC.001.002.260408",
