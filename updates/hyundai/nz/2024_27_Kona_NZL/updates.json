@@ -1,0 +1,34 @@
+{
+  "brand": "HM",
+  "destPath": "2024_27_Kona_NZL",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTY5OCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI2Mjk0LzIwMjRfMjdfS29uYV9OWkwuanNvbiIsImlzTnN1bSI6dHJ1ZX0.zRugB_4l9EyxbCRgOQsBxHbQFi-xJ1Rg_MR7sd6dRiE",
+  "dvcName": "2024-27 Kona",
+  "engDvcName": "2024-27 Kona",
+  "engVclName": "Kona",
+  "mcode": "1698",
+  "mediaType": "USB",
+  "modelNames": [
+    "SX2AS.SCBMC.NZ",
+    "SX2MY27AS.SCBMC.NZ",
+    "SX2AS.SLBMC.NZ",
+    "SX2MY27AS.SLBMC.NZ"
+  ],
+  "platformCode": "23",
+  "priority": "100",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "SX2.OCE.ccNC.*",
+    "SX2MY27.OCE.ccNC.*",
+    "SX2.OCE.ccNC_Lite.*",
+    "SX2MY27.OCE.ccNC_Lite.*"
+  ],
+  "swVers": [
+    "SX2.OCE.ccNC.001.002.260811",
+    "SX2MY27.OCE.ccNC.001.002.260811",
+    "SX2.OCE.ccNC_Lite.001.002.260811",
+    "SX2MY27.OCE.ccNC_Lite.001.002.260811"
+  ],
+  "vclName": "Kona"
+}

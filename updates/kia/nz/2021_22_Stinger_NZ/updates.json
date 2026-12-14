@@ -1,7 +1,7 @@
 {
   "brand": "KM",
   "destPath": "2021_22_Stinger_NZ",
-  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTIzNCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L2Z1bW8vMjIzMjUvMjAyMV8yMl9TdGluZ2VyX05aLmpzb24iLCJpc05zdW0iOnRydWV9.840Nb0cgUW9Oes0QafCXwNzGmj95c4xBHfocKjytx9I",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTIzNCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L2Z1bW8vMjQ4OTUvMjAyMV8yMl9TdGluZ2VyX05aLmpzb24iLCJpc05zdW0iOnRydWV9.id71natub0t48zuJguyqMosISclQUDq-uvbrIyZYyrw",
   "dvcName": "2021-23 Stinger",
   "engDvcName": "",
   "engVclName": "",
@@ -21,8 +21,8 @@
     "CK_22.AUS.S5W_L.*"
   ],
   "swVers": [
-    "CK_PE.AUS.S5W_L.001.001.260319",
-    "CK_22.AUS.S5W_L.001.001.260319"
+    "CK_PE.AUS.S5W_L.001.001.260820",
+    "CK_22.AUS.S5W_L.001.001.260820"
   ],
   "vclName": "Stinger"
 }

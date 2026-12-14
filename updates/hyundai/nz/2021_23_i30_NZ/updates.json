@@ -1,0 +1,25 @@
+{
+  "brand": "HM",
+  "destPath": "2021_23_i30_NZ",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTIzMSIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L2Z1bW8vMjQ4NTUvMjAyMV8yM19pMzBfTlouanNvbiIsImlzTnN1bSI6dHJ1ZX0.nDwyMzT2LLzCit5X30-sRSC-IQzGsv6cIqIA47OUOE4",
+  "dvcName": "2021-23 i30",
+  "engDvcName": "",
+  "engVclName": "",
+  "mcode": "1231",
+  "mediaType": "USB",
+  "modelNames": [
+    "PDAS.S5BLN.AAU"
+  ],
+  "platformCode": "14",
+  "priority": "498",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "PD_21.AUS.S5W_L.*"
+  ],
+  "swVers": [
+    "PD_21.AUS.S5W_L.001.001.260820"
+  ],
+  "vclName": "i30"
+}

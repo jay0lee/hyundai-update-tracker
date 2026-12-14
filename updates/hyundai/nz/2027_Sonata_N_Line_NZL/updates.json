@@ -1,0 +1,25 @@
+{
+  "brand": "HM",
+  "destPath": "2027_Sonata_N_Line_NZL",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMjIyNSIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI2MzIzLzIwMjdfU29uYXRhX05fTGluZV9OWkwuanNvbiIsImlzTnN1bSI6dHJ1ZX0.Ppv5NmAjO7zcPSvmmYRJxBTaBYehwwotiaIcYXiXPsc",
+  "dvcName": "2027 Sonata N Line",
+  "engDvcName": "2027 Sonata N Line",
+  "engVclName": "Sonata",
+  "mcode": "2225",
+  "mediaType": "USB",
+  "modelNames": [
+    "DN8MY27AS.SCBMC.AU"
+  ],
+  "platformCode": "23",
+  "priority": "100",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "DN8MY27.OCE.ccNC.*"
+  ],
+  "swVers": [
+    "DN8MY27.OCE.ccNC.001.002.260811"
+  ],
+  "vclName": "Sonata"
+}

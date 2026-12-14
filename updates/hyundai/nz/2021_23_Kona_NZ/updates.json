@@ -1,0 +1,25 @@
+{
+  "brand": "HM",
+  "destPath": "2021_23_Kona_NZ",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTI0MCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L2Z1bW8vMjQ4NjAvMjAyMV8yM19Lb25hX05aLmpzb24iLCJpc05zdW0iOnRydWV9.zV0szXrtd4h61PRJcwM-RhQDq4ufHbI7D9wCqghddjk",
+  "dvcName": "2021-23 Kona",
+  "engDvcName": "",
+  "engVclName": "",
+  "mcode": "1240",
+  "mediaType": "USB",
+  "modelNames": [
+    "OSAS.S5BLN.AAU"
+  ],
+  "platformCode": "14",
+  "priority": "498",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "OS_PE.AUS.S5W_L.*"
+  ],
+  "swVers": [
+    "OS_PE.AUS.S5W_L.001.001.260820"
+  ],
+  "vclName": "Kona"
+}

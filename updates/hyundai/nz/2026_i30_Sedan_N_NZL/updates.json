@@ -1,7 +1,7 @@
 {
   "brand": "HM",
   "destPath": "2026_i30_Sedan_N_NZL",
-  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMjE4OSIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzIzMjcyLzIwMjZfaTMwX1NlZGFuX05fTlpMLmpzb24iLCJpc05zdW0iOnRydWV9.vSWWQD4OTV1h4gJTTDBk1AZpqzfqPsyHNCZuvyFNlQs",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMjE4OSIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI1ODQwLzIwMjZfaTMwX1NlZGFuX05fTlpMLmpzb24iLCJpc05zdW0iOnRydWV9.I1opCQXILKIeq8sXRZGOkZQjEDGdfeHlOnutvNXhcJU",
   "dvcName": "2026 i30 Sedan N",
   "engDvcName": "2026 i30 Sedan N",
   "engVclName": "i30 Sedan N",
@@ -20,7 +20,7 @@
     "CN7N_PE_26.AUS.S5W_L.*"
   ],
   "swVers": [
-    "CN7N_PE_26.AUS.S5W_L.001.001.260319"
+    "CN7N_PE_26.AUS.S5W_L.001.001.260820"
   ],
   "vclName": "i30 Sedan N"
 }

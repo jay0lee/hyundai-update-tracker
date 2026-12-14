@@ -1,0 +1,25 @@
+{
+  "brand": "HM",
+  "destPath": "2020_22_IONIQ_Hybrid_10_25_NZ",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiOTE5IiwiaW5mRmlsZVBhdGgiOiJuc3VtLWZpbGUtdXBsb2FkOi8vbWFuaWZlc3QvZnVtby8yNDg1OC8yMDIwXzIyX0lPTklRX0h5YnJpZF8xMF8yNV9OWi5qc29uIiwiaXNOc3VtIjp0cnVlfQ.hNhvMsPAjAIy_hOSnx1Ha6IDt783g1tdI3ahO1UHG8c",
+  "dvcName": "2020-22 IONIQ Hybrid",
+  "engDvcName": "",
+  "engVclName": "",
+  "mcode": "919",
+  "mediaType": "USB",
+  "modelNames": [
+    "AEAH.S5BLN.AAU"
+  ],
+  "platformCode": "14",
+  "priority": "499",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "AE_H_PE.AUS.S5W_L.*"
+  ],
+  "swVers": [
+    "AE_H_PE.AUS.S5W_L.001.001.260820"
+  ],
+  "vclName": "IONIQ Hybrid"
+}

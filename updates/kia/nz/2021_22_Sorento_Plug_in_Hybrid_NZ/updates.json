@@ -1,7 +1,7 @@
 {
   "brand": "KM",
   "destPath": "2021_22_Sorento_Plug_in_Hybrid_NZ",
-  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTI0MiIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L2Z1bW8vMjIzMjMvMjAyMV8yMl9Tb3JlbnRvX1BsdWdfaW5fSHlicmlkX05aLmpzb24iLCJpc05zdW0iOnRydWV9.vu1BVx-pa_xgiAHJxju41wy7lb_pEHd9J7r9iY3aHGE",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTI0MiIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L2Z1bW8vMjQ4OTMvMjAyMV8yMl9Tb3JlbnRvX1BsdWdfaW5fSHlicmlkX05aLmpzb24iLCJpc05zdW0iOnRydWV9.Riksbebnz7N3RBkQdtR_hg7apj_2EnQsThAp-U5ON2Y",
   "dvcName": "2021-23 Sorento PHEV",
   "engDvcName": "",
   "engVclName": "",
@@ -21,8 +21,8 @@
     "MQ4_P_22.AUS.S5W_L.*"
   ],
   "swVers": [
-    "MQ4_P.AUS.S5W_L.001.001.260319",
-    "MQ4_P_22.AUS.S5W_L.001.001.260319"
+    "MQ4_P.AUS.S5W_L.001.001.260820",
+    "MQ4_P_22.AUS.S5W_L.001.001.260820"
   ],
   "vclName": "Sorento PHEV"
 }

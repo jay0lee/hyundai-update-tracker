@@ -1,7 +1,7 @@
 {
   "brand": "HM",
   "destPath": "2025_26_TUCSON_NZL",
-  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTkwMyIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzIzNDkwLzIwMjVfMjZfVFVDU09OX05aTC5qc29uIiwiaXNOc3VtIjp0cnVlfQ.aii5PMkBf_iAN3_4C1lv1V8BVGclNo-ZKF7ltmMVM14",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTkwMyIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI2MzQ5LzIwMjVfMjZfVFVDU09OX05aTC5qc29uIiwiaXNOc3VtIjp0cnVlfQ.XfI1KeOFBGd3YfYtGTM3oRNREeswG8IIvGQ4QYhoRjQ",
   "dvcName": "2025-26 Tucson",
   "engDvcName": "2025-26 Tucson",
   "engVclName": "Tucson",
@@ -25,10 +25,10 @@
     "NX4MY26.OCE.ccNC_Lite.*"
   ],
   "swVers": [
-    "NX4MY26.OCE.ccNC.001.002.260408",
-    "NX4E.OCE.ccNC.001.002.260408",
-    "NX4E.OCE.ccNC_Lite.001.002.260408",
-    "NX4MY26.OCE.ccNC_Lite.001.002.260408"
+    "NX4E.OCE.ccNC.001.002.260811",
+    "NX4MY26.OCE.ccNC.001.002.260811",
+    "NX4E.OCE.ccNC_Lite.001.002.260811",
+    "NX4MY26.OCE.ccNC_Lite.001.002.260811"
   ],
   "vclName": "Tucson"
 }

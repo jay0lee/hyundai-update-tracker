@@ -1,7 +1,7 @@
 {
   "brand": "HM",
   "destPath": "2023_ioniq6_NZL",
-  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTY4NCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzIzMjI0LzIwMjNfaW9uaXE2X05aTC5qc29uIiwiaXNOc3VtIjp0cnVlfQ.WqTdZFKxXrsFmkzBE_CcPQaYeQNrl8ObvgQAjg9tgoM",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTY4NCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI1ODE3LzIwMjNfaW9uaXE2X05aTC5qc29uIiwiaXNOc3VtIjp0cnVlfQ.RvgwlvcjNA7zN4Ufu1JnFhX7346umcH3QEjCnXAxtUw",
   "dvcName": "2023 IONIQ 6",
   "engDvcName": "2023 IONIQ 6",
   "engVclName": "IONIQ 6",
@@ -20,7 +20,7 @@
     "CE_E.AUS.S5W_*.***.***"
   ],
   "swVers": [
-    "CE_E.AUS.S5W_L.001.001.260319"
+    "CE_E.AUS.S5W_L.001.001.260820"
   ],
   "vclName": "IONIQ 6"
 }

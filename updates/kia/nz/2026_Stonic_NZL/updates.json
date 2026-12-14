@@ -1,7 +1,7 @@
 {
   "brand": "KM",
   "destPath": "2026_Stonic_NZL",
-  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMjE2MyIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzIzMjQ2LzIwMjZfU3RvbmljX05aTC5qc29uIiwiaXNOc3VtIjp0cnVlfQ.NPBOUWkr3-MLSGEVWqv2RFDfTcBcg4zg_yULgLzyn54",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMjE2MyIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI1ODIxLzIwMjZfU3RvbmljX05aTC5qc29uIiwiaXNOc3VtIjp0cnVlfQ.2O8dd2krbWFywSwkqQhW3ynFL3oTSJybWiWQH743stw",
   "dvcName": "2026 Stonic",
   "engDvcName": "2026 Stonic",
   "engVclName": "Stonic",
@@ -20,7 +20,7 @@
     "YB_PE2.AUS.S5W_L.*"
   ],
   "swVers": [
-    "YB_PE2.AUS.S5W_L.001.001.260319"
+    "YB_PE2.AUS.S5W_L.001.001.260820"
   ],
   "vclName": "Stonic"
 }

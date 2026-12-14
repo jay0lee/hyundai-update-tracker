@@ -1,0 +1,28 @@
+{
+  "brand": "KM",
+  "destPath": "2021_22_Niro_Electric_NZ",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiOTM5IiwiaW5mRmlsZVBhdGgiOiJuc3VtLWZpbGUtdXBsb2FkOi8vbWFuaWZlc3QvZnVtby8yNDg3MS8yMDIxXzIyX05pcm9fRWxlY3RyaWNfTlouanNvbiIsImlzTnN1bSI6dHJ1ZX0.2NjodgLI_zk2EqP8hSsXJX0kr7qI4jRBuYunrbVLFHs",
+  "dvcName": "2021-22 Niro EV",
+  "engDvcName": "",
+  "engVclName": "",
+  "mcode": "939",
+  "mediaType": "USB",
+  "modelNames": [
+    "DEAE.S5BLN.AAU",
+    "DEBE.S5BLN.AAU"
+  ],
+  "platformCode": "14",
+  "priority": "500",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "DE_E_20.AUS.S5W_L.*",
+    "DE_E_22.AUS.S5W_L.*"
+  ],
+  "swVers": [
+    "DE_E_20.AUS.S5W_L.001.001.260820",
+    "DE_E_22.AUS.S5W_L.001.001.260820"
+  ],
+  "vclName": "Niro EV"
+}

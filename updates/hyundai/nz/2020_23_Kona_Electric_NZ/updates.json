@@ -1,0 +1,28 @@
+{
+  "brand": "HM",
+  "destPath": "2020_23_Kona_Electric_NZ",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiOTI4IiwiaW5mRmlsZVBhdGgiOiJuc3VtLWZpbGUtdXBsb2FkOi8vbWFuaWZlc3QvZnVtby8yNDg2Mi8yMDIwXzIzX0tvbmFfRWxlY3RyaWNfTlouanNvbiIsImlzTnN1bSI6dHJ1ZX0.j0TvnFw8JV5Ix11RGZQXZ6tfL4g7NxOPdKx3VBiU5Ao",
+  "dvcName": "2020-23 Kona Electric",
+  "engDvcName": "2020-23 Kona Electric",
+  "engVclName": "Kona Electric",
+  "mcode": "928",
+  "mediaType": "USB",
+  "modelNames": [
+    "OSAE.S5BLN.AAU",
+    "OSBE.S5BLN.AAU"
+  ],
+  "platformCode": "14",
+  "priority": "499",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "OS_E_20.AUS.S5W_L.*",
+    "OS_E_PE.AUS.S5W_L.*"
+  ],
+  "swVers": [
+    "OS_E_20.AUS.S5W_L.001.001.260820",
+    "OS_E_PE.AUS.S5W_L.001.001.260820"
+  ],
+  "vclName": "Kona Electric"
+}

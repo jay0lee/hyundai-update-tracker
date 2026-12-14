@@ -1,0 +1,25 @@
+{
+  "brand": "HM",
+  "destPath": "2021_23_Santa_Fe_NZ",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTIzNSIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L2Z1bW8vMjQ4NjQvMjAyMV8yM19TYW50YV9GZV9OWi5qc29uIiwiaXNOc3VtIjp0cnVlfQ.h1buTcohiysxOuxgkfFP7A-A51CD16doi9-6NkAwjpA",
+  "dvcName": "2021-23 Santa Fe",
+  "engDvcName": "",
+  "engVclName": "",
+  "mcode": "1235",
+  "mediaType": "USB",
+  "modelNames": [
+    "TMFLAS.S5BLN.AAU"
+  ],
+  "platformCode": "14",
+  "priority": "499",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "TM_FL.AUS.S5W_L.*"
+  ],
+  "swVers": [
+    "TM_FL.AUS.S5W_L.001.001.260820"
+  ],
+  "vclName": "Santa Fe"
+}

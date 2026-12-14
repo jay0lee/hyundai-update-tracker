@@ -1,7 +1,7 @@
 {
   "brand": "HM",
   "destPath": "2025_26_TUCSON_Hybrid_NZL",
-  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTkwNCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzIzNDkxLzIwMjVfMjZfVFVDU09OX0h5YnJpZF9OWkwuanNvbiIsImlzTnN1bSI6dHJ1ZX0.KPdfhpVcotrU3hH44IgZEitDgUDcEpnkJP-RveIlR-U",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiMTkwNCIsImluZkZpbGVQYXRoIjoibnN1bS1maWxlLXVwbG9hZDovL21hbmlmZXN0L3Njb21vLzI2MzUxLzIwMjVfMjZfVFVDU09OX0h5YnJpZF9OWkwuanNvbiIsImlzTnN1bSI6dHJ1ZX0.WXzKdmTgsuE6CHT2WZuioPaFO_akwmKDFlXxyM1Htfw",
   "dvcName": "2025-26 Tucson Hybrid",
   "engDvcName": "2025-26 Tucson Hybrid",
   "engVclName": "Tucson Hybrid",
@@ -25,10 +25,10 @@
     "NX4MY26.OCE.ccNC_Lite.*"
   ],
   "swVers": [
-    "NX4E.OCE.ccNC.001.002.260408",
-    "NX4MY26.OCE.ccNC.001.002.260408",
-    "NX4E.OCE.ccNC_Lite.001.002.260408",
-    "NX4MY26.OCE.ccNC_Lite.001.002.260408"
+    "NX4E.OCE.ccNC.001.002.260811",
+    "NX4MY26.OCE.ccNC.001.002.260811",
+    "NX4E.OCE.ccNC_Lite.001.002.260811",
+    "NX4MY26.OCE.ccNC_Lite.001.002.260811"
   ],
   "vclName": "Tucson Hybrid"
 }

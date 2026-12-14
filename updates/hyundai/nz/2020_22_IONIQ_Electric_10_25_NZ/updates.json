@@ -1,0 +1,25 @@
+{
+  "brand": "HM",
+  "destPath": "2020_22_IONIQ_Electric_10_25_NZ",
+  "downloadCode": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJOYVUgQVBJIFNlcnZlciIsImV4cCI6MjUzNDAyMzAwNzk5LCJ1c2VyQXV0aCI6Ik4iLCJyZWdpb24iOiJueiIsIm1jb2RlIjoiOTIxIiwiaW5mRmlsZVBhdGgiOiJuc3VtLWZpbGUtdXBsb2FkOi8vbWFuaWZlc3QvZnVtby8yNDg1Ny8yMDIwXzIyX0lPTklRX0VsZWN0cmljXzEwXzI1X05aLmpzb24iLCJpc05zdW0iOnRydWV9.HW5IzZg0YeFIiLTLoeLQF52dMv6cqte3grLJ2nvo9qs",
+  "dvcName": "2020-22 IONIQ Electric",
+  "engDvcName": "",
+  "engVclName": "",
+  "mcode": "921",
+  "mediaType": "USB",
+  "modelNames": [
+    "AEAE.S5BLN.AAU"
+  ],
+  "platformCode": "14",
+  "priority": "499",
+  "registYn": "N",
+  "releaseDate": "",
+  "serviceYn": "Y",
+  "swVerIdxs": [
+    "AE_E_PE.AUS.S5W_L.*"
+  ],
+  "swVers": [
+    "AE_E_PE.AUS.S5W_L.001.001.260820"
+  ],
+  "vclName": "IONIQ Electric"
+}
