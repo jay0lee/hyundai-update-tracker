@@ -10,12 +10,8 @@
   "modelNames": [
     "US4AS.SCBMC.ID",
     "US4AH.SCBMC.ID",
-    "US4VIPAS.SCBMC.ID",
-    "US4VIPAH.SCBMC.ID",
     "US4AS.SLBMC.ID",
-    "US4AH.SLBMC.ID",
-    "US4VIPAS.SLBMC.ID",
-    "US4VIPAH.SLBMC.ID"
+    "US4AH.SLBMC.ID"
   ],
   "platformCode": "23",
   "priority": "100",
@@ -24,15 +20,11 @@
   "serviceYn": "Y",
   "swVerIdxs": [
     "????.US4.SEA.ccNC.???.*",
-    "????.US4VIP.SEA.ccNC.???.*",
-    "????.US4.SEA.ccNC_Lite.???.*",
-    "????.US4VIP.SEA.ccNC_Lite.???.*"
+    "????.US4.SEA.ccNC_Lite.???.*"
   ],
   "swVers": [
     "2699.US4.SEA.ccNC.001.002.260909",
-    "2699.US4VIP.SEA.ccNC_Lite.001.002.260909",
-    "2699.US4.SEA.ccNC_Lite.001.002.260909",
-    "2699.US4VIP.SEA.ccNC.001.002.260909"
+    "2699.US4.SEA.ccNC_Lite.001.002.260909"
   ],
   "vclName": "Staria"
 }
